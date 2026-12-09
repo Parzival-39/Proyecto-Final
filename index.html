@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyecto Final</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/wow/1.1.2/wow.min.js"></script>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/ResponsiveSlides.js/1.55/responsiveslides.min.js"></script>
+    
+    <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1/dist/fancybox/fancybox.umd.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1/dist/fancybox/fancybox.css"/>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+    <link rel="stylesheet" href="estilo.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+
+    <a href="#inicio" class="flecha_subir" aria-label="">
+        <i class="fa-solid fa-circle-arrow-up"></i>
+    </a>
+
+    <header >
+        <div id="inicio" class="ancho margen arriba">
+            <div class="logo">
+                <img src="imagenes/logo.png" alt="">
+            </div>
+
+        <nav id="menu">
+            <ul>
+                <li><a href="#inicio">INICIO</a></li>
+                <li><a href="#nosotros">NOSOTROS</a></li>
+                <li><a href="#carousel">SERVICIOS</a></li>
+                <li><a href="#planes">PLANES</a></li>
+                <li><a href="#galeria">GALERIA</a></li>
+                <li><a href="#contacto">CONTACTO</a></li>
+                <li><a href="#preguntas">PREGUNTAS FRECUENTES</a></li>
+            </ul>
+            
+        </nav>
+
+        <div class="menu_bar">
+                <i id="icono" class="fa-solid fa-bars"></i>
+            </div>
+        </div>  
+    </header>
+
+
+
+    <section class="slider">
+        <ul class="rslides">
+            <li><img src="imagenes/Slide1.jpg" alt=""></li>
+            <li><img src="imagenes/Slide2.jpg" alt=""></li>
+            <li><img src="imagenes/Slide3.jpg" alt=""></li>
+        </ul>
+
+        <div class="ancho margen contenido centrar">
+            <div class="texto_slide">
+                <h3>Bienvenido a BrisaNatural</h3>
+                <h2>Una experiencia premium en lavandería</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+                    Dolore ipsum atque quod quam, tenetur soluta.</p>
+                <a href="#servicios">Conoce nuestros servicios</a>
+            </div>
+        </div>
+    </section>
+    
+
+
+    <section id="nosotros" class="parallax">
+        <div class="ancho margen nosotros ">
+            <div class="info_nosotros animate__animated animate__fadeInLeft">
+                <h2>Nosotros</h2>
+                <div class="linea_verde"></div>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+                    Velit ullam quisquam ut atque repudiandae sint quod 
+                    similique magni illo porro minus harum vero assumenda 
+                    ab repellat ad, tempora quae dicta omnis itaque deleniti illum! Incidunt.
+                </p>
+            </div>
+            
+            <figure class="animate__animated animate__fadeInRight">
+                <img src="imagenes/lavadoras.webp" alt="">
+            </figure>
+        </div>
+    </section>
+
+    <br><br>
+
+    <section  id="carousel" class="ancho margen">
+
+        <h2  class="titulo_servicios">Nuestros <span class="azul">Servicios</span></h2>
+
+        <div class="carousel_wrapper">
+            <div class="btn_flecha">
+                <a href="#" id="back-button" class="arrow" aria-label="Anterior">
+                    <i class="fa-solid fa-chevron-left"></i>
+                </a>
+                <a href="#" id="forward-button" class="arrow" aria-label="Siguiente">
+                    <i class="fa-solid fa-chevron-right"></i>
+                </a>
+            </div>
+
+            <div id="slide-container">
+
+                <article class="slide">
+                    <img src="imagenes/planchado.jpg" alt="">
+                    <div class="info_slide">
+                        <h3>Planchado</h3>
+                        <p>
+                            Servicio de planchado de ropa, trajes, sabanas, pantalones, y más.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="slide">
+                    <img src="imagenes/lavadoropa.jpg" alt="">
+                    <div class="info_slide">
+                        <h3>Lavado de ropa</h3>
+                        <p>
+                            Lavado de ropa, ropa de vestir, trajes de oficina.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="slide">
+                    <img src="imagenes/tintoreria.webp" alt="">
+                    <div class="info_slide">
+                        <h3>Tintorería</h3>
+                        <p>
+                            Servicio de tintorería para trajes de alta costura, trajes de oficina.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="slide">
+                    <img src="imagenes/lavado_negocios.jpg" alt="">
+                    <div class="info_slide">
+                        <h3>Servicio para negocios</h3>
+                        <p>
+                            Ofrecemos servicio para hoteles, oficinas, casas hogar y más.
+                        </p>
+                    </div>
+                </article>
+                
+                <article class="slide">
+                    <img src="imagenes/toallas.jpg" alt="">
+                    <div class="info_slide">
+                        <h3>Lavado de Toallas</h3>
+                        <p>
+                            Servicio de lavado de toallas por pieza.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="slide">
+                    <img src="imagenes/tenis.png" alt="">
+                    <div class="info_slide">
+                        <h3>Lavado y cuidado de zapatos</h3>
+                        <p>
+                            Limpieza de tenis, zapatos de vestir, zapatos de uso deportivo.
+                        </p>
+                    </div>
+                </article>
+            </div>
+        </div>
+
+        <div class="slide-indicators">
+            <a href="#" class="slide-indicator active"></a>
+            <a href="#" class="slide-indicator"></a>
+            <a href="#" class="slide-indicator"></a>
+            <a href="#" class="slide-indicator"></a>
+        </div>
+
+        <div class="btn_servicios">
+            <a href="#contacto">CONTACTANOS</a>
+        </div>
+    </section>
+<br><br>
+
+
+
+    <section class="nuestros_planes" id="planes">
+        <br>
+        <div class="ancho margen centrar">
+            <h2 class="titulo_servicios">Nuestros <span class="azul">planes</span></h2>
+
+        <br>
+
+        <div class="planes">
+            <article class="plan">
+                <h3>Lavado Basico</h3>
+                <br>
+                <img src="imagenes/precio1.jpg" alt="">
+                <div class="precio">
+                    <h1>$150</h1>
+                </div>
+                <div class="datos">
+                    <li><i class="fa-solid fa-check"></i> Lavado, secado y doblado por kilo </li>
+                    <li><i class="fa-solid fa-check"></i> Entrega en 48 horas</li>
+                    <li><i class="fa-solid fa-check"></i> Detergente y suavizante estándar</li>
+                    <li><i class="fa-solid fa-check"></i> Hasta 8 kg por mes incluidos</li>
+                    <li><i class="fa-solid fa-check"></i> Atención en mostrador (sin servicio a domicilio)</li>
+                </div>
+                
+
+            </article>
+
+            <article  class="plan">
+                <h3>Lavado Premium</h3>
+                <br>
+                <img src="imagenes/precio2webp.webp" alt="">
+                <div class="precio">
+                    <h1>$220</h1>
+                </div>
+                <div class="datos">
+                    <li><i class="fa-solid fa-check"></i> Lavado, secado y doblado por kilo, con planchado de hasta 5 prendas por pedido</li>
+                    <li><i class="fa-solid fa-check"></i> Entrega en 24 horas</li>
+                    <li><i class="fa-solid fa-check"></i> Elección de detergente hipoalergénico o suavizante aromático</li>
+                    <li><i class="fa-solid fa-check"></i> Hasta 30 kg por mes incluidos</li>
+                    <li><i class="fa-solid fa-check"></i> Recolección y entrega a domicilio una vez por semana</li>
+                </div>
+                
+                
+            </article>
+
+            <article  class="plan">
+                <h3>Plan para Negocios</h3>
+                <br>
+                <img src="imagenes/precio3.jpg" alt="">
+                <div class="precio">
+                    <h1>$350</h1>
+                </div>
+                <div class="datos">
+                    <li><i class="fa-solid fa-check"></i> Lavado, secado, planchado y doblado de toda la ropa</li>
+                    <li><i class="fa-solid fa-check"></i> Entrega exprés el mismo día en pedidos recibidos antes de las 10:00 a. m.</li>
+                    <li><i class="fa-solid fa-check"></i> Tratamiento de manchas difíciles y lavado especial para prendas delicadas sin costo extra</li>
+                    <li><i class="fa-solid fa-check"></i> Hasta 60 kg por mes incluidos, más un edredón o cobija al mes</li>
+                    <li><i class="fa-solid fa-check"></i> Recolección y entrega a domicilio ilimitada, con prioridad en la atención</li>
+                </div>
+                
+                
+            </article>
+        </div>
+        <br> <br>
+    </div>
+        
+</section>
+
+    <section id="galeria" class="galeria_seccion ancho centrar">
+        <h2 class="titulo_servicios">Nuestra <span class="azul">Galería</span></h2>
+        <div class="galeria_fotos">
+            <a href="imagenes/Fancy1.jpg" class="enlacefoto"  data-fancybox="gallery">
+                <figure class="galeria">
+                    <img src="imagenes/Fancy1.jpg" alt="" class="foto_imagen">
+                </figure>
+            </a>
+
+            <a href="imagenes/Fancy2.jpg" class="enlacefoto"  data-fancybox="gallery">
+                <figure class="galeria">
+                    <img src="imagenes/Fancy2.jpg" alt="" class="foto_imagen">
+                </figure>
+            </a>
+
+            <a href="imagenes/Fancy3.jpg" class="enlacefoto"  data-fancybox="gallery">
+                <figure class="galeria">
+                    <img src="imagenes/Fancy3.jpg" alt="" class="foto_imagen">
+                </figure>
+            </a>
+
+            <a href="imagenes/Fancy4.jpg" class="enlacefoto"  data-fancybox="gallery">
+                <figure class="galeria">
+                    <img src="imagenes/Fancy4.jpg" alt="" class="foto_imagen">
+                </figure>
+            </a>
+
+            <a href="imagenes/Fancy5.jpg" class="enlacefoto"  data-fancybox="gallery">
+                <figure class="galeria">
+                    <img src="imagenes/Fancy5.jpg" alt="" class="foto_imagen">
+                </figure>
+            </a>
+
+            <a href="imagenes/Jersey.webp" class="enlacefoto"  data-fancybox="gallery">
+                <figure class="galeria">
+                    <img src="imagenes/Jersey.webp" alt="" class="foto_imagen">
+                </figure>
+            </a>
+        </div>
+    </section>
+
+    <section id="contacto" class="parallax">
+        <div class="ancho margen contacto">
+            <div class="form_agenda">
+                <h2>Agenda un <span class="azul">servicio</span></h2>
+
+    <form id="formulario" name="formulario" class="form_grid" novalidate>
+    <div class="campo">
+        <i class="fa-solid fa-user"></i>
+        <input type="text" id="nombre" name="nombre" placeholder="Nombre" required>
+    </div>
+
+    <div class="campo">
+        <i class="fa-solid fa-envelope"></i>
+        <input type="email" id="correo" name="correo" placeholder="Correo" required>
+    </div>
+
+    <div class="campo">
+        <i class="fa-solid fa-phone"></i>
+        <input type="tel" id="telefono" name="telefono" placeholder="999 999 9999" required>
+    </div>
+
+    <div class="campo">
+        <label for="servicio"><i class="fa-solid fa-shirt"></i></label>
+        <select name="servicio" id="servicio" required>
+            <option value="">Elije una opción</option>
+            <option value="#Planchado">Planchado</option>
+            <option value="#LavadoRopa">Lavado de Ropa</option>
+            <option value="#LavadoTenis">Lavado de Tenis</option>
+            <option value="#Tintoreria">Servicio de Tintoreria</option>
+            <option value="#Toallas">Lavado de Toallas</option>
+            <option value="#ServNegocios">Servicio para Negocios</option>
+            
+        </select>
+    </div>
+
+    <div class="campo">
+        <i class="fa-solid fa-calendar-days"></i>
+        <input type="date" id="fecha" name="fecha" aria-label="Día de entrega" required>
+    </div>
+
+    <div class="campo">
+        <i class="fa-solid fa-clock"></i>
+        <input type="time" id="hora" name="hora" aria-label="Hora de entrega" required>
+    </div>
+
+    <div class="campo campo_textarea">
+        <label for="comentario"><i class="fa-solid fa-comment-dots"></i></label>
+        <textarea id="comentario" name="comentario" rows="4" placeholder="Dejanos tu comentario"></textarea>
+    </div>
+
+    <div class="campo_btn">
+        <button type="button" id="enviar" name="enviar" method="POST" class="btn_enviar">Enviar</button>
+    </div>
+</form>
+            </div>
+
+            <div class="clipped">
+                <img src="imagenes/lavadora_form.jpg" alt="Lavadora">
+            </div>
+        </div>
+    </section>
+
+
+    <br><br>
+
+
+    <section class="ancho margen Equipo centrar">
+        <h2>Nuestro <span class="azul">Equipo</span> </h2>
+        <br>
+
+        <div class="equipo_personal">
+            <figure>
+                <img src="imagenes/personal1.jpg" alt="">
+                <div>
+                    <h4>Nicole Bolton</h4>
+                    <br>
+                    <p>Experta en manchas difíciles; siempre deja la ropa impecable y fresca.</p>
+                </div>
+            </figure>
+
+            <figure>
+                <img src="imagenes/personal2.jpg" alt="">
+                <div>
+                    <h4> Lauren Ebsary</h4>
+                    <br>
+                    <p>Atiende con calidez en mostrador y resuelve cualquier duda rápidamente.</p>
+                </div>
+            </figure>
+
+            <figure>
+                <img src="imagenes/personal3.jpg" alt="">
+                <div>
+                    <h4>Carmen Cruz</h4>
+                    <br>
+                    <p>Encargada con años de experiencia; cuida cada pedido con dedicación y puntualidad.</p>
+                </div>
+            </figure>
+
+            <figure>
+                <img src="imagenes/personal4.jpg" alt="">
+                <div>
+                    <h4>Karla Panini</h4>
+                    <br>
+                    <p> Encargada del lavado y planchado; cada prenda queda perfecta y bien doblada.</p>
+                </div>
+            </figure>
+        </div>
+        
+    </section>
+
+<br><br>
+
+    <section id="preguntas" class="preguntas">
+        <section class="ancho margen ">
+        <h2 class="titulo_servicios">Preguntas <span class="azul">Frecuentes</span></h2>
+        <br>
+
+        <div class="contenedor_preguntas">
+
+            <figure>
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/SpgLJLkFQ2M?si=_eKQk9N_X9-cdvJO" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </figure>
+
+            <div>
+                <div class="acordeon_titulo">
+                    <h3>¿Cuánto tiempo tardan en tener lista mi ropa?</h3>
+                    <i class="fa-solid fa-arrow-down flecha"></i>
+                </div>
+
+                <article class="acordeon_contenido">
+                    <p>
+                        El servicio estándar de lavado, secado y doblado tarda 24 horas. 
+                        Si necesitas tu ropa más rápido, ofrecemos servicio exprés con entrega 
+                        el mismo día para pedidos recibidos antes de las 10:00 a. m. (con un cargo adicional).
+                    </p>
+                </article>
+
+                <div class="acordeon_titulo">
+                    <h3>¿Cómo se cobra el servicio?</h3>
+                    <i class="fa-solid fa-arrow-down flecha"></i>
+                </div>
+
+                <article class="acordeon_contenido">
+                    <p>
+                        El lavado por kilo se cobra según el peso de la ropa, 
+                        que se pesa frente a ti al momento de recibirla. 
+                        Las prendas especiales, como edredones, cobijas, cortinas o ropa delicada, 
+                        tienen un precio por pieza. Siempre te entregamos un ticket 
+                        con el detalle antes de comenzar.
+                    </p>
+                </article>
+
+                <div class="acordeon_titulo">
+                    <h3>¿Qué pasa si mi prenda se daña o se pierde?</h3>
+                    <i class="fa-solid fa-arrow-down flecha"></i>
+                </div>
+
+                <article class="acordeon_contenido">
+                    <p>
+                        Revisamos cada prenda al recibirla y anotamos cualquier 
+                        detalle previo, como manchas o desgaste. Si una prenda 
+                        se daña o se extravía mientras está bajo nuestro cuidado, 
+                        nos hacemos responsables y la compensamos de acuerdo con 
+                        nuestra política de reposición. Te recomendamos presentar 
+                        tu ticket al recoger tu pedido y revisar tus prendas en ese momento.
+                    </p>
+                </article>
+
+                <div class="acordeon_titulo">
+                    <h3>¿Pueden quitar manchas difíciles o lavar prendas delicadas?</h3>
+                    <i class="fa-solid fa-arrow-down flecha"></i>
+                </div>
+
+                <article class="acordeon_contenido">
+                    <p>
+                        Sí, tratamos manchas comunes como grasa, vino, tinta o sudor 
+                        con productos adecuados para cada tipo de tela. 
+                        Algunas manchas muy antiguas pueden no salir por 
+                        completo, pero siempre te avisamos antes. 
+                        Para prendas delicadas (seda, lana, vestidos o trajes), 
+                        pídenos lavado especial o limpieza en seco.
+                    </p>
+                </article>
+            </div>
+        </div>
+            
+
+
+
+    </section>
+    </section>
+    
+
+    <footer>
+        <div class="ancho margen footer_contenido">
+            <div class="footer_marca">
+                <div class="footer_logo">
+                    <img src="imagenes/logo2.png" alt="Brisa Natural">
+                </div>
+                <p>
+                    "En Brisa Natural, cada prenda recibe el cuidado delicado que merece, 
+                    para que la frescura y la elegancia te acompañen todos los días."
+                </p>
+            </div>
+
+            <div class="footer_contacto">
+                <h3>Contáctanos</h3>
+                <ul class="footer_datos">
+                    <li><i class="fa-solid fa-location-dot"></i> Calle 58 #123 entre calle 25 y 27</li>
+                    <li><i class="fa-solid fa-phone"></i> +52 123-456-7890</li>
+                    <li><i class="fa-brands fa-whatsapp"></i> +52 123-456-7890</li>
+                    <li><i class="fa-regular fa-envelope"></i> BrisaNatural@gmail.com</li>
+                </ul>
+                <div class="footer_redes">
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                </div>
+            </div>
+
+            <div class="mapa">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14895.471323639627!2d-89.67667165270906!3d21.03797378082311!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8f5675ae044a4ea9%3A0xe1d5bda88f99b93b!2sEZ%20Clean%20Lavanderias!5e0!3m2!1ses-419!2smx!4v1796601218919!5m2!1ses-419!2smx" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+            </div>
+        </div>
+    </footer>
+
+
+
+
+    <script >
+        $(function () {
+            $(".rslides").responsiveSlides({
+                auto: true,
+                speed: 500,
+                timeout: 3000,
+                pager: false,
+                nav: true,
+                pause: false,
+
+            });
+        });
+
+        $(".acordeon_titulo").click(function () {
+            var t = $(this);
+            var tp = t.next();
+            tp.slideToggle();
+        });
+
+        Fancybox.bind('[data-fancybox="gallery"]', {});
+
+        document.querySelectorAll('a[href="#inicio"]').forEach((btn) => {
+            btn.addEventListener("click", (e) => {
+                e.preventDefault();
+                window.scrollTo({ top: 0, behavior: "smooth" });
+            });
+        });
+
+        $("#icono").click(function () {
+            $("#menu").slideToggle(400);
+        });
+
+
+        $("#enviar").click(function () {
+
+        if ($("#nombre").val().trim() == "") {
+        alert("Escribe tu nombre");
+        $("#nombre").focus();
+        return 0;
+        } 
+        
+        else if ($("#correo").val().trim() == "") {
+            alert("Escribe tu correo");
+            $("#correo").focus();
+            return 0;
+        } 
+        
+        else if ($("#telefono").val().trim() == "") {
+            alert("Escribe un numero telefonico");
+            $("#telefono").focus();
+            return 0;
+        } 
+        
+        else if ($("#servicio").val().trim() == "") {
+            alert("Selecciona el servicio que deseas");
+            $("#servicio").focus();
+            return 0;
+        } 
+        
+        else if ($("#fecha").val().trim() == "") {
+            alert("Elige el día de tu cita");
+            $("#fecha").focus();
+            return 0;
+        } 
+        
+        else if ($("#hora").val().trim() == "") {
+            alert("Elige la hora de tu cita");
+            $("#hora").focus();
+            return 0;
+        } 
+        
+            document.getElementById("formulario").submit();
+        });
+
+
+    </script>
+
+    <script src="carrousel.js"></script>
+</body>
+</html>
